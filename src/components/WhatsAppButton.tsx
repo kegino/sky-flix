@@ -10,7 +10,9 @@ interface WhatsAppButtonProps {
   className?: string;
 }
 
-export function WhatsAppButton(,
+export function WhatsAppButton({
+  href,
+  keyword = "Sky Flix",
   label = "Falar no WhatsApp",
   variant = "whatsapp",
   size = "md",
