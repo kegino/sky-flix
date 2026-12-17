@@ -1,0 +1,60 @@
+# Sky Flix
+
+> Sky Flix: streaming IPTV premium de alta estabilidade com +35.000 canais, filmes, séries e futebol em 4K. Servidores CDN velozes, ativação imediata e suporte no WhatsApp. Teste grátis.
+
+## Visão Geral e Fatos Verificáveis
+- **Site oficial:** https://skyflix.website/
+- **Marca / Serviço:** Sky Flix
+- **Título principal:** skyflix.website
+- **País / Idioma:** Brasil (pt-BR)
+- **Serviço:** Lista e assinatura de streaming IPTV com canais ao vivo, filmes, séries e esportes
+- **Qualidade e codecs:** 4K, Full HD, HD, SD e H265 (HEVC)
+- **Aplicativos compatíveis:** XCIPTV Player, IPTV Smarters Pro, TiviMate, SmartOne, DuplexPlay, VLC (M3U / Xtream Codes / HLS)
+- **Internet recomendada:** 5 Mbps (SD), 10 Mbps (HD), 15 Mbps (Full HD), 25+ Mbps (4K H265)
+- **Atendimento:** WhatsApp +5511933821957
+
+## Planos e Preços (BRL)
+- **Sky Flix Mensal:** R$35
+- **Sky Flix Trimestral:** R$90
+- **Sky Flix Semestral:** R$170
+- **Sky Flix Anual:** R$280
+
+## Páginas Principais
+- [Página Inicial](https://skyflix.website/)
+- [planos](https://skyflix.website/planos)
+- [beneficios](https://skyflix.website/beneficios)
+- [como funciona](https://skyflix.website/como-funciona)
+- [teste](https://skyflix.website/teste)
+- [faq](https://skyflix.website/faq)
+- [blog](https://skyflix.website/blog)
+- [contato](https://skyflix.website/contato)
+- [politica de privacidade](https://skyflix.website/politica-de-privacidade)
+- [termos de uso](https://skyflix.website/termos-de-uso)
+
+## Perguntas Frequentes (Respostas Diretas)
+- **O que é o Sky Flix e como funciona?** O Sky Flix é um serviço premium de streaming IPTV que transmite mais de 35.000 canais ao vivo, filmes, séries e esportes diretamente pela sua conexão de internet. Basta instalar um aplicativo compatível na sua Smart TV, TV Box, celular ou computador, inserir seus dados de login e assistir imediatamente em resolução até 4K.
+- **O Sky Flix trava durante os jogos de futebol?** Não. A infraestrutura do Sky Flix utiliza servidores dedicados com tecnologia anti-buffering H.265 e CDN distribuída estrategicamente pelo Brasil. O sinal é balanceado dinamicamente para assegurar transmissão 100% lisa mesmo em finais de campeonatos com picos extremos de audiência.
+- **Em quais aparelhos posso usar o Sky Flix?** O Sky Flix é compatível com praticamente todos os dispositivos: Smart TVs (Samsung, LG, TCL, Philco, Sony), TV Box Android, Amazon Fire TV Stick, Chromecast, smartphones Android e iPhones, tablets, computadores (Windows e Mac) e navegadores web.
+- **Como faço para solicitar um teste grátis?** Basta clicar em qualquer botão de 'Solicitar Teste Grátis' nesta página para abrir uma conversa no nosso WhatsApp oficial. Nosso time envia suas credenciais e o tutorial de configuração em poucos minutos, sem cobrar nada e sem pedir cartão de crédito.
+- **Qual velocidade de internet é recomendada para o Sky Flix?** Para canais em resolução HD recomendamos pelo menos 10 Mbps de velocidade estável. Para Full HD, 20 Mbps. E para conteúdos em 4K Ultra HD com som surround, recomendamos uma conexão a partir de 35 Mbps.
+- **Como recebo meu acesso após o pagamento?** A ativação é praticamente imediata. Assim que o pagamento (Pix, cartão ou boleto) for confirmado, você recebe no WhatsApp o seu usuário, senha, URL do servidor (Xtream Codes) e o link da lista M3U, além de suporte humanizado passo a passo para configurar.
+
+## Guias e Artigos do Blog
+- [O que é o Sky Flix e como funciona o streaming IPTV de alta performance](https://skyflix.website/blog/o-que-e-sky-flix-como-funciona-guia-completo)
+- [Melhores aplicativos para usar o Sky Flix na Smart TV em 2026](https://skyflix.website/blog/melhores-aplicativos-para-usar-o-sky-flix-na-smart-tv)
+- [Como assistir futebol ao vivo no Sky Flix sem travamento e sem delay](https://skyflix.website/blog/como-assistir-futebol-ao-vivo-sem-travar-no-sky-flix)
+- [Sky Flix em 4K: qual velocidade de internet você realmente precisa?](https://skyflix.website/blog/sky-flix-4k-qual-a-velocidade-de-internet-ideal)
+- [Como instalar o Sky Flix no Amazon Fire Stick e TV Box passo a passo](https://skyflix.website/blog/como-instalar-sky-flix-no-fire-stick-e-tv-box)
+- [IPTV sem travar: como a tecnologia do Sky Flix elimina o buffering](https://skyflix.website/blog/iptv-sem-travar-como-o-sky-flix-elimina-o-buffering)
+- [sky flix vs tv por assinatura tradicional comparativo](https://skyflix.website/blog/sky-flix-vs-tv-por-assinatura-tradicional-comparativo)
+- [como configurar lista m3u e xtream codes no sky flix](https://skyflix.website/blog/como-configurar-lista-m3u-e-xtream-codes-no-sky-flix)
+- [sky flix no celular como assistir em qualquer lugar](https://skyflix.website/blog/sky-flix-no-celular-como-assistir-em-qualquer-lugar)
+- [como solicitar teste gratis sky flix pelo whatsapp](https://skyflix.website/blog/como-solicitar-teste-gratis-sky-flix-pelo-whatsapp)
+- [planos sky flix quanto custa e qual o melhor para voce](https://skyflix.website/blog/planos-sky-flix-quanto-custa-e-qual-o-melhor-para-voce)
+
+## Contexto Completo
+## Especificações de Compatibilidade e Suporte
+- Smart TVs: Samsung (Tizen), LG (webOS), Android TV e Google TV
+- Dispositivos: TV Box Android, Amazon Fire TV Stick, Apple TV / iPhone (iOS), Smartphones Android, Windows e Mac
+- Protocolos suportados: M3U, Xtream Codes API, HLS, MPEGTS
+- Teste gratuito disponível mediante contato no WhatsApp oficial antes da contratação
