@@ -71,7 +71,7 @@ export function Hero() {
                 <Star key={i} className="size-3.5 fill-current" aria-hidden="true" />
               ))}
             </div>
-            <span>Nota 4.9 de satisfação</span>
+            <span>Nota 4,8 de satisfação · 5.860 avaliações</span>
           </div>
         </div>
       </div>
