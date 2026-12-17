@@ -1,3 +1,4 @@
+import { CHECKOUT_URL } from "@/lib/whatsapp";
 import { Check, Sparkles } from "lucide-react";
 import { WhatsAppButton } from "./WhatsAppButton";
 
@@ -35,7 +36,7 @@ export const PLANS: Plan[] = [
     id: "trimestral",
     name: "Trimestral",
     duration: "90 dias de acesso",
-    price: "R$ 90",
+    price: "R$ 100",
     period: "/trimestre",
     description: "Excelente custo-benefício para garantir 3 meses de entretenimento sem interrupções.",
     popular: false,
@@ -71,9 +72,9 @@ export const PLANS: Plan[] = [
     id: "anual",
     name: "Anual",
     duration: "365 dias de acesso",
-    price: "R$ 280",
+    price: "R$ 300",
     period: "/ano",
-    description: "Maior economia! 1 ano inteiro de acesso ilimitado por apenas R$ 23,33 por mês.",
+    description: "Maior economia! 1 ano inteiro de acesso ilimitado por apenas R$ 25,00 por mês.",
     popular: false,
     ctaKeyword: "Plano Anual Sky Flix",
     features: [
@@ -121,7 +122,7 @@ export function PlanCard({ plan }: { plan: Plan }) {
       </ul>
 
       <div className="mt-6 pt-2">
-        <WhatsAppButton
+        <WhatsAppButton href={CHECKOUT_URL}
           keyword={plan.ctaKeyword}
           label="Contratar Plano"
           variant={plan.popular ? "primary" : "whatsapp"}
